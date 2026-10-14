@@ -1,5 +1,5 @@
 package := Rcmdr
-version := 2.17.0
+version := 2.18.0
 
 R := $(wildcard pkg/R/*.R)
 Rnw := $(wildcard pkg/vignettes/*.Rnw)

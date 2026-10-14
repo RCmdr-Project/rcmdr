@@ -1,3 +1,7 @@
+Changes in version 2.18.0
+
+ o New menu entry -> "Statistics" -> "Non parametric test" -> "Two-sample Kolmogorov-Smirnov test..." to perform a Kolmogoros-Smirnov test for two indepent samples
+
 Changes in version 2.17.0
 
  o New menu entry  -> "Predict using active model" -> "Input data and predict..." to input new values for predictor variables and compute the prediction
