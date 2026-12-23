@@ -832,7 +832,8 @@ twoWayRepeatedMeasures <- function () {
     insertRmdSection(paste0(gettextRmdHeader("Repeated-Measures ANOVA: between = "),
                             rhs, gettextRmdHeader(", within = "), wsrowfactorName, "*", wscolfactorName))
     if (plot == "1" || print == "1"){
-      within <- paste0("c(", paste(paste0('"', responses, '"'), collapse=", "), ")")
+      responses.byrow <- as.vector(t(matrix(responses, nrow, ncol)))
+      within <- paste0("c(", paste(paste0('"', responses.byrow, '"'), collapse=", "), ")")
       between <- if (length (bsfactors > 0)){
         paste0(", between.names=c(", paste(paste0('"', bsfactors, '"'), collapse=", "), ")")
       } else {
